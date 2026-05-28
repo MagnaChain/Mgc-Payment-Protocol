@@ -54,7 +54,7 @@
     "asn1.js-rfc5280": "^3.0.0",
     "bs58": "^4.0.1",
     "jsrsasign": "^8.0.12",
-    "protobufjs": "=5.0.3"
+    "protobufjs": "=7.5.8"
   },
   "peerDependencies": {
     "mgc-corelib": "git+ssh:git@github.com:MagnaChain/Mgc-Corelib.git"
